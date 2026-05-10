@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubre El Salvador | Turismo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="navbar" role="banner">
+        <div class="logo">
+            <span class="logo-icono">🇸🇻</span>
+            <span class="logo-texto">El Salvador</span>
+        </div>
+        <nav aria-label="Navegación principal">
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#galeria">Destinos</a></li>
+                <li><a href="#info">Información</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" class="theme-btn" aria-label="Cambiar modo oscuro" title="Modo oscuro">
+            <span class="icono-tema">🌙</span>
+        </button>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero" aria-labelledby="hero-titulo">
+            <h1 id="hero-titulo">Descubre El Salvador</h1>
+            <p class="hero-subtitulo">Playas doradas, volcanes majestuosos y una cultura vibrante te esperan en el corazón de Centroamérica.</p>
+            <button id="explorar-btn" class="btn-hero">Explorar destinos</button>
+        </section>
+
+        <section id="galeria" class="galeria" aria-labelledby="galeria-titulo">
+            <h2 id="galeria-titulo">Destinos Destacados</h2>
+            <div class="grid-galeria">
+                <article class="tarjeta">
+                    <div class="tarjeta-img">
+                    <img src="./img/tunco.jpg" alt="Playa El Tunco al atardecer" loading="lazy">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h3>Playa El Tunco</h3>
+                        <p>Paraíso del surf con atardeceres de película y ambiente bohemio.</p>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <div class="tarjeta-img">
+                        <img src="./img/ruta.jpg" alt="Pueblo colorido en Ruta de las Flores" loading="lazy">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h3>Ruta de las Flores</h3>
+                        <p>Recorrido encantador por pueblos pintorescos entre montañas y cafetales.</p>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <div class="tarjeta-img">
+                        <img src="./img/volcan.jpg" alt="Volcán Ilamatepec" loading="lazy">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h3>Volcán Ilamatepec</h3>
+                        <p>El coloso de Santa Ana con una laguna verde esmeralda en su cráter.</p>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <div class="tarjeta-img">
+                        <img src="./img/lago.jpg" alt="Lago de Coatepeque" loading="lazy">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h3>Lago de Coatepeque</h3>
+                        <p>Un espejo de agua turquesa formado en un antiguo cráter volcánico.</p>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <div class="tarjeta-img">
+                        <img src="./img/joya.jpg" alt="Joya de Cerén" loading="lazy">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h3>Joya de Cerén</h3>
+                        <p>Patrimonio de la Humanidad, la Pompeya de América bajo cenizas.</p>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <div class="tarjeta-img">
+                        <img src="./img/suchi.jpg" alt="Suchitoto" loading="lazy">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h3>Suchitoto</h3>
+                        <p>Ciudad colonial con calles empedradas, arte y vistas al Lago Suchitlán.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="info" class="informacion" aria-labelledby="info-titulo">
+            <h2 id="info-titulo">Datos del país</h2>
+            <div class="columnas-info">
+                <div class="col">
+                    <span class="col-icono">🏙️</span>
+                    <h3>Capital</h3>
+                    <p>San Salvador</p>
+                </div>
+                <div class="col">
+                    <span class="col-icono">🗣️</span>
+                    <h3>Idioma oficial</h3>
+                    <p>Español</p>
+                </div>
+                <div class="col">
+                    <span class="col-icono">💵</span>
+                    <h3>Moneda</h3>
+                    <p>Dólar USD </p>
+                </div>
+                <div class="col">
+                    <span class="col-icono">☀️</span>
+                    <h3>Clima</h3>
+                    <p>Tropical cálido todo el año</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto" role="contentinfo">
+        <p>&copy; 2026 Turismo El Salvador. Todos los derechos reservados.</p>
+    </footer>
+
+    <button id="scroll-top" class="scroll-top-btn" aria-label="Volver arriba" title="Volver arriba">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
